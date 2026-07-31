@@ -1,0 +1,6 @@
+{
+  "name": "PelembeTech - Gestão de Estoque",
+  "description": "Sistema completo de gestão de estoque, vendas (PDV), compras, clientes, fornecedores e relatórios para a PelembeTech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
